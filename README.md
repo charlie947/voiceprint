@@ -1,0 +1,53 @@
+# voiceprint
+
+Turns your own spoken words into a finished article. AI does the research,
+structure, headings and checking. You supply the sentences, by talking.
+
+## Why it works
+
+Text reads as human in proportion to how much of your literal wording survives
+into it. Not your ideas, your sentences. Measured on one article, varying only
+how much was model-composed:
+
+| Your own words | Verdict |
+|---|---|
+| 100% | 100% human |
+| 87.5% | 100% human |
+| 71.7% | 58% human |
+| 61.7% | 57% human |
+| 13.5% | 100% AI |
+
+It is a threshold, not a slope. About one sentence in eight can be written for
+you. That covers joins and transitions, not sections.
+
+## Install
+
+**Claude Code:** copy the `voiceprint` folder into `~/.claude/skills/`, then
+type `/voiceprint`.
+
+**Claude, ChatGPT or Gemini in a browser:** paste the contents of `SKILL.md` as
+your first message, then paste your transcript.
+
+## Use
+
+1. Talk for 11 to 13 minutes per 1,500 words you want. Record it, or dictate
+   into Google Docs with Tools > Voice typing, which is free with no length cap.
+2. Get a raw transcript. Do not tidy it.
+3. Run the skill. It plans structure, then cuts your transcript down.
+4. Check it: `python3 trace.py draft.md transcript.txt` — fails below 85%.
+5. Retype any sentence it flags, in your own words.
+
+## What this is not
+
+Not a humaniser and not a detection bypass. Style rewriting, humaniser prompts
+and register-matching were all tested and all made results worse. This produces
+writing that genuinely is yours, because you said it.
+
+If you will not record yourself, this does nothing for you.
+
+## Honest limits
+
+It predicts a verdict, it does not guarantee one. Genuinely human writing is
+misclassified sometimes, and detectors misfire hardest on non-native English
+speakers, autistic writers and formulaic genres. Keep your recording, raw
+transcript and draft history — provenance beats any score.
