@@ -25,8 +25,9 @@ you. That covers joins and transitions, not sections.
 **Claude Code:** copy the `voiceprint` folder into `~/.claude/skills/`, then
 type `/voiceprint`.
 
-**Claude, ChatGPT or Gemini in a browser:** paste the contents of `SKILL.md` as
-your first message, then paste your transcript.
+**Claude, ChatGPT or Gemini in a browser:** open `PROMPT.md` and follow it. It
+is written to be pasted straight into a chat box, in three short messages. No
+install, no Python.
 
 ## Use
 
@@ -34,8 +35,13 @@ your first message, then paste your transcript.
    into Google Docs with Tools > Voice typing, which is free with no length cap.
 2. Get a raw transcript. Do not tidy it.
 3. Run the skill. It plans structure, then cuts your transcript down.
-4. Check it: `python3 trace.py draft.md transcript.txt` — fails below 85%.
+4. Check it. On Claude Code, save your transcript as `transcript.txt` and the
+   draft as `draft.md` in the same folder, then run
+   `python3 trace.py draft.md transcript.txt`. It fails below 85%. In a browser
+   chat, `PROMPT.md` has a manual version of the same check.
 5. Retype any sentence it flags, in your own words.
+
+See `EXAMPLE.md` for a real before and after, with the numbers.
 
 ## What this is not
 
