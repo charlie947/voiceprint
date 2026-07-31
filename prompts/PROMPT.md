@@ -35,6 +35,20 @@ repetition are the part that makes this work.
 
 ---
 
+## Message 2b — optional, when the plan shows gaps
+
+If the plan says something is thin or missing, paste this:
+
+```
+Before we go further, give me up to five questions about what is missing. Make each one force a specific: a number, a moment, something that went wrong, or an opinion I would defend. Do not answer any of them yourself. I will record my answers and paste the raw transcript, and you will treat those answers as more source material to cut from.
+```
+
+Answer them out loud, into the same recording or a new one. Paste the raw
+result. Do not type the answers, because typed answers read as written prose
+and that is the whole thing this method avoids.
+
+---
+
 ## Message 3 — after it gives you the plan
 
 ```

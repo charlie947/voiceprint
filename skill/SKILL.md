@@ -89,6 +89,33 @@ Return a plan, not paragraphs:
 
 No body text at this stage. None.
 
+## Step 3.5 — Ask for what is missing
+
+The plan will expose gaps. Do not fill them yourself. Ask.
+
+Give them a short numbered list, five questions maximum, each aimed at one
+specific hole. Good questions force something only they have:
+
+1. **A number.** "You said it saved time. How much, on what?"
+2. **A moment.** "Walk me through the first time it broke."
+3. **A failure.** "What did you try before this that did not work?"
+4. **An opinion they would defend.** "What do people get wrong about this?"
+5. **The objection.** "Why would someone sensible disagree?"
+
+Then say this plainly: **answer them out loud, in the same recording or a new
+one, and paste the raw transcript.** Not typed. Typed answers drift into
+written register and lose the thing this whole method depends on.
+
+Append their answers to the original transcript. They are now source material
+and get cut exactly like the rest.
+
+If they answer by typing anyway, use it, but tell them those sections will read
+differently from the spoken parts.
+
+**Never answer your own question.** If a gap stays open after asking, either
+cut that section from the plan or leave it as a visible gap in the draft. A gap
+they can see is fixable. A gap you filled is a failure they cannot see.
+
 ## Step 4 — Edit by deletion
 
 The transcript is the draft. The work is subtractive.
