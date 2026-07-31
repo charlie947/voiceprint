@@ -1,3 +1,12 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Personal voice data stays local. Only the example ships.
+voices/*
+!voices/example/
+!voices/README.md
+recordings/*
+!recordings/.gitkeep
+drafts/*
+!drafts/.gitkeep

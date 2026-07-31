@@ -2,13 +2,13 @@
 """Prove every sentence in a draft came from the transcript.
 
 Usage:
-    python3 trace.py <draft.md> <transcript.txt> [--gate 90]
+    python3 bin/trace.py <draft.md> <transcript.txt> [--gate 90]
 
 This is the gate that matters. Pangram reads the prose, not the pipeline, so
 what decides the verdict is how much of the finished text is literally the
 author's own wording. Ideas sourced from a human do not help. Sentences do.
 
-Measured on one article, same source recording,
+Measured on this system, 31/07/2026, same article and same source recording,
 varying only the proportion of model-composed sentences:
 
     100.0% traceable  ->  100% human
