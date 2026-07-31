@@ -43,6 +43,19 @@ install, no Python.
 
 See `EXAMPLE.md` for a real before and after, with the numbers.
 
+## Try it in 30 seconds
+
+The `example/` folder holds a real transcript and the article cut from it.
+
+```
+git clone https://github.com/charlie947/voiceprint.git
+cd voiceprint
+python3 trace.py example/article.md example/transcript.txt
+```
+
+That article scored 100% human. The same recording written up by a model
+instead of cut down scored 100% AI.
+
 ## What this is not
 
 Not a humaniser and not a detection bypass. Style rewriting, humaniser prompts
