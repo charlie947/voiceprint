@@ -22,6 +22,20 @@ you. That covers joins and transitions, not sections.
 
 ## Install
 
+```
+git clone https://github.com/charlie947/voiceprint.git
+cd voiceprint
+bash setup.sh
+```
+
+That creates your folders, checks what you have, installs the Claude Code skill
+if you want it, and runs the tools against a bundled example so you can see they
+work.
+
+Then drop your transcripts into `voices/yourname/` and type `/voiceprint`.
+
+## Install, the long way
+
 **Claude Code:** copy the `voiceprint` folder into `~/.claude/skills/`, then
 type `/voiceprint`.
 
