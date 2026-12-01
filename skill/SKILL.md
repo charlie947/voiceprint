@@ -135,10 +135,12 @@ so they can replace it in their own words.
 
 ## Step 5 — Check it
 
-If they have Python, `trace.py` ships with this skill:
+If they have Python, `trace.py` is in the `bin/` folder of the cloned voiceprint
+repo. Run it from inside that folder, with full paths to their files if they
+are somewhere else:
 
 ```
-python3 trace.py draft.md transcript.txt
+python3 bin/trace.py drafts/draft.md voices/yourname/transcript.txt
 ```
 
 It classifies every sentence against the transcript and fails the draft below
